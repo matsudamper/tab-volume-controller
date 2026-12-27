@@ -7,6 +7,9 @@ npx web-ext build --source-dir=src --artifacts-dir=web-ext-artifacts --overwrite
 
 # 共通ルール
 
+## 不具合調査
+不具合調査を始める前に、Git の全履歴を取得する。
+
 ## docs の参照
 リポジトリに存在する `docs/` 以下のエージェント向けドキュメントがあれば、必ず読んで従う。無いファイルは無視してよい。
 
